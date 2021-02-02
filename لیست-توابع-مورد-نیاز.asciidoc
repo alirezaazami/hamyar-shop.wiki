@@ -1,11 +1,50 @@
 لیست توابع مورد نیاز در این بخش بیان شده است
 
 ----
-https://developer.wordpress.org/reference/functions/add_theme_support/[add_theme_support]
+add_theme_support
 فعال کردن امکانات قالب (مانند عنوان، تصویر شاخص ...)
+https://developer.wordpress.org/reference/functions/add_theme_support/
 ----
 
 ----
-https://developer.wordpress.org/reference/functions/get_template_part/[get_template_part]
+get_template_part
 فراخوانی یک الگو در یک قسمت از صفحه
+https://developer.wordpress.org/reference/functions/get_template_part/
 ----
+
+----
+wp_head
+تابعی که هر آنچه به این اکشن متصل هست را اجرا میکند. در  فایل هدر و قبل از بستن تگ هد باید قرار بگیرد
+https://developer.wordpress.org/reference/functions/wp_head/
+----
+
+----
+wp_footer
+تابعی که هر آنچه به این اکشن متصل هست را اجرا میکند. در  فایل فوتر و قبل از بستن تگ بادی باید قرار بگیرد
+https://developer.wordpress.org/reference/functions/wp_footer/
+----
+
+----
+language_attributes
+html نمایش تنظیمات زبان در تگ 
+https://developer.wordpress.org/reference/functions/language_attributes/
+----
+
+----
+bloginfo
+نمایش اطلاعات سایت کنونی
+https://developer.wordpress.org/reference/functions/bloginfo/
+----
+
+----
+body_class
+body نمایش کلاس های متصل شده به تگ 
+https://developer.wordpress.org/reference/functions/body_class/
+----
+
+----
+wp_body_open
+تابعی که اکشنی به همین نام را در ابتدای بادی اجرا میکند
+https://developer.wordpress.org/reference/functions/wp_body_open/
+----
+
