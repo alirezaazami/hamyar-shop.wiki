@@ -1,0 +1,12 @@
+[[vegibit.com|https://vegibit.com]]
+{{{لیست فانکشن های پر استفاده وردپرس برای قالب}}}
+----
+[[codex.wordpress.org/Function_Reference|https://codex.wordpress.org/Function_Reference]]
+{{{لیست همه فانکشن ها}}}
+----
+[[developer.wordpress.org/reference/|https://developer.wordpress.org/reference/]]
+{{{جستجوی همه موارد در وردپرس}}}
+----
+
+
+
