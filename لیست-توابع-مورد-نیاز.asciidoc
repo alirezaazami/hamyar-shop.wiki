@@ -3,6 +3,3 @@
 https://developer.wordpress.org/reference/functions/add_theme_support/[add_theme_support]
 فعال کردن امکانات قالب (مانند عنوان، تصویر شاخص ...)
 
-<style>
-*{direction:rtl}
-</style>
