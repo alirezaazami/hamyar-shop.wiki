@@ -1,5 +1,11 @@
 لیست توابع مورد نیاز در این بخش بیان شده است
 
+----
 https://developer.wordpress.org/reference/functions/add_theme_support/[add_theme_support]
 فعال کردن امکانات قالب (مانند عنوان، تصویر شاخص ...)
+----
 
+----
+https://developer.wordpress.org/reference/functions/get_template_part/[get_template_part]
+فراخوانی یک الگو در یک قسمت از صفحه
+----
