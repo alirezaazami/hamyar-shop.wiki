@@ -48,3 +48,16 @@ wp_body_open
 https://developer.wordpress.org/reference/functions/wp_body_open/
 ----
 
+----
+comments_template
+فراخوانی تمپلیت کامنت ها
+https://developer.wordpress.org/reference/functions/comments_template/
+----
+
+----
+get_theme_file_uri
+به دست آوردن مسیر فایل در قالب فعال یا قالب والد
+https://developer.wordpress.org/reference/functions/get_theme_file_uri/
+----
+
+
