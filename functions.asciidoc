@@ -60,4 +60,20 @@ get_theme_file_uri
 https://developer.wordpress.org/reference/functions/get_theme_file_uri/
 ----
 
+----
+register_sidebar
+ساخت یک سایدار جدید
+https://developer.wordpress.org/reference/functions/register_sidebar/
+----
 
+----
+is_active_sidebar
+بررسی اینکه آیا درون یک سایدبار ، ابزارکی وجود دارد یا نه
+https://developer.wordpress.org/reference/functions/dynamic_sidebar/
+----
+
+----
+dynamic_sidebar
+نمایش ابزارک های داخل یک سایدبار
+https://developer.wordpress.org/reference/functions/dynamic_sidebar/
+----
