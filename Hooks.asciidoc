@@ -1,0 +1,7 @@
+لیست اکشن های  استفاده شده در این بخش بیان شده است
+
+----
+widgets_init
+اکشنی که برای رجیستر کردن ساید بار باید به آن متصل شد
+https://developer.wordpress.org/reference/hooks/widgets_init/
+----
