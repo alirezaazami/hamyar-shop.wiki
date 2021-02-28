@@ -77,3 +77,28 @@ dynamic_sidebar
 نمایش ابزارک های داخل یک سایدبار
 https://developer.wordpress.org/reference/functions/dynamic_sidebar/
 ----
+
+----
+register_nav_menus
+رجیستر کردن منو برای قالب
+https://developer.wordpress.org/reference/functions/register_nav_menus/
+----
+
+----
+has_nav_menu
+بررسی اینکه آیا برای یک موقعیت منو ، آیتمی انتخاب شده است یا نه
+https://developer.wordpress.org/reference/functions/has_nav_menu/
+----
+
+----
+wp_nav_menu
+نمایش یک منو
+https://developer.wordpress.org/reference/functions/wp_nav_menu/
+----
+
+----
+get_bloginfo
+به دست آوردن اطلاعات راجع به وبسایت کنونی
+https://developer.wordpress.org/reference/functions/get_bloginfo/
+----
+
