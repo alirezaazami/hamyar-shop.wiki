@@ -5,3 +5,21 @@ widgets_init
 اکشنی که برای رجیستر کردن ساید بار باید به آن متصل شد
 https://developer.wordpress.org/reference/hooks/widgets_init/
 ----
+
+----
+init
+اکشنی که بعد از لود شدن کامل وردپس و قبل از ارسال هدر ها اجرا خواهد شد
+https://developer.wordpress.org/reference/hooks/init/
+----
+
+----
+nav_menu_link_attributes
+فیلتری که روی خصیصه های لینک های منو تاثیر میگذارد
+https://developer.wordpress.org/reference/hooks/nav_menu_link_attributes/
+----
+
+----
+nav_menu_css_class
+فیلتری که روی کلاس های آیتم های منو تاثیر میگذارد
+https://developer.wordpress.org/reference/hooks/nav_menu_css_class/
+----
