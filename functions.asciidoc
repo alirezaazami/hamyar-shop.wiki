@@ -102,3 +102,16 @@ get_bloginfo
 https://developer.wordpress.org/reference/functions/get_bloginfo/
 ----
 
+----
+add_image_size
+افزودن یک ابعاد جدید برای برش تصاویر
+https://developer.wordpress.org/reference/functions/add_image_size/
+----
+
+----
+get_the_post_thumbnail
+به دست آوردن تصویر متصل به یک پست
+https://developer.wordpress.org/reference/functions/get_the_post_thumbnail/
+----
+
+
