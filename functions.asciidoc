@@ -115,3 +115,160 @@ https://developer.wordpress.org/reference/functions/get_the_post_thumbnail/
 ----
 
 
+----
+get_previous_post_link
+لینک مقاله قبلی در صفحه سینگل
+https://developer.wordpress.org/reference/functions/get_previous_post_link/
+----
+
+----
+get_next_post_link
+لینک مقاله بعدی در صفحه سینگل
+https://developer.wordpress.org/reference/functions/get_next_post_link/
+----
+
+----
+previous_posts_link
+لینک مقاله های قبلی در صفحه آرشیو
+https://developer.wordpress.org/reference/functions/previous_posts_link/
+----
+
+----
+next_posts_link
+لینک مقاله های بعدی در صفحه آرشیو
+https://developer.wordpress.org/reference/functions/next_posts_link/
+----
+
+----
+the_posts_pagination
+قرار دادن صفحه بندی در صفحه آرشیو
+https://developer.wordpress.org/reference/functions/the_posts_pagination/
+----
+
+----
+the_tags
+نمایش تگ های یک مقاله
+https://developer.wordpress.org/reference/functions/the_tags/
+----
+
+----
+get_the_ID
+ به دست آوردن ID یک مقاله
+https://developer.wordpress.org/reference/functions/get_the_ID/
+----
+
+----
+the_title
+نمایش عنوان یک مقاله
+https://developer.wordpress.org/reference/functions/the_title/
+----
+
+----
+the_time
+نمایش زمان انتشار یک مقاله
+https://developer.wordpress.org/reference/functions/the_time/
+----
+
+----
+the_category
+نمایش لیست دسته بندی های یک مقاله
+https://developer.wordpress.org/reference/functions/the_category/
+----
+
+----
+the_author
+نمایش نویسنده یک مقاله
+https://developer.wordpress.org/reference/functions/the_author/
+----
+
+----
+have_posts
+اگر حداقل یک مقاله ورود داشته باشد مقدار true را باز میگرداند (استفاده در حلقه)
+https://developer.wordpress.org/reference/functions/have_posts/
+----
+
+----
+the_post
+در داخل حلقه متغییر های مقاله را آماده استفاده میکند
+https://developer.wordpress.org/reference/functions/the_post/
+----
+
+----
+the_content
+نمایش محتوای یک مقاله
+https://developer.wordpress.org/reference/functions/the_content/
+----
+
+----
+get_avatar
+به دست آوردن تگ تصویر آواتار یک نویسنده
+https://developer.wordpress.org/reference/functions/get_avatar/
+----
+
+----
+get_comment_author
+به دست آوردن نویسنده یک کامنت
+https://developer.wordpress.org/reference/functions/get_comment_author/
+----
+
+----
+get_comment_date
+به دست آوردن تاریخ ثبت یک کامنت
+https://developer.wordpress.org/reference/functions/get_comment_date/
+----
+
+----
+comment_text
+نمایش متن کامنت
+https://developer.wordpress.org/reference/functions/comment_text/
+----
+
+----
+comment_reply_link
+نمایش لینک پاسخ به یک کامنت
+https://developer.wordpress.org/reference/functions/comment_reply_link/
+----
+
+----
+get_comments_number
+به دست آوردن تعداد کامنت های روی یک مقاله
+https://developer.wordpress.org/reference/functions/get_comments_number/
+----
+
+----
+wp_list_comments
+نمایش لیست کامنت های یک مقاله
+https://developer.wordpress.org/reference/functions/wp_list_comments/
+----
+
+----
+paginate_comments_links
+نمایش  یا فراخوانی صفحه بندی کامنت های یک مقاله
+https://developer.wordpress.org/reference/functions/paginate_comments_links/
+----
+
+----
+comment_form
+نمایش فرم ارسال کامنت
+https://developer.wordpress.org/reference/functions/comment_form/
+----
+
+----
+get_post_time
+به دست آوردن زمان نوشتن یک مقاله
+https://developer.wordpress.org/reference/functions/get_post_time/
+----
+
+----
+get_the_date
+به دست آوردن تاریخ نوشتن یک پست
+https://developer.wordpress.org/reference/functions/get_the_date/
+----
+
+----
+add_query_arg
+افزودن کوئری استرینگ به یک مسیر
+https://developer.wordpress.org/reference/functions/add_query_arg/
+----
+
+
