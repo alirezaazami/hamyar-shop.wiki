@@ -23,3 +23,10 @@ nav_menu_css_class
 فیلتری که روی کلاس های آیتم های منو تاثیر میگذارد
 https://developer.wordpress.org/reference/hooks/nav_menu_css_class/
 ----
+
+
+----
+comment_form_fields
+فیلتری که روی فیلد های فرم کامنت تاثیر میگذارد
+https://developer.wordpress.org/reference/hooks/comment_form_fields/
+----
